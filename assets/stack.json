@@ -7,10 +7,10 @@
   "TSZH_Project",
   "mental-health"
  ],
- "Fastify": [
+ "Node.js": [
   "max-hackaton"
  ],
- "Node.js": [
+ "Fastify": [
   "max-hackaton"
  ],
  "Dart Frog": [
@@ -84,13 +84,13 @@
  "Kotlin": [
   "TSZH_Project"
  ],
- "pandas": [
+ "NumPy": [
   "acselerator",
   "mac-2026-hackaton",
   "ozon-ml-champ",
   "vtb"
  ],
- "NumPy": [
+ "pandas": [
   "acselerator",
   "mac-2026-hackaton",
   "ozon-ml-champ",
@@ -101,7 +101,7 @@
   "mac-2026-hackaton",
   "vtb"
  ],
- "LightGBM": [
+ "CatBoost": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
@@ -109,7 +109,7 @@
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
- "CatBoost": [
+ "LightGBM": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
