@@ -7,10 +7,10 @@
   "TSZH_Project",
   "mental-health"
  ],
- "Node.js": [
+ "Fastify": [
   "max-hackaton"
  ],
- "Fastify": [
+ "Node.js": [
   "max-hackaton"
  ],
  "Dart Frog": [
@@ -101,15 +101,15 @@
   "mac-2026-hackaton",
   "vtb"
  ],
+ "scikit-learn": [
+  "mac-2026-hackaton",
+  "ozon-ml-champ"
+ ],
  "CatBoost": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
  "LightGBM": [
-  "mac-2026-hackaton",
-  "ozon-ml-champ"
- ],
- "scikit-learn": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
@@ -144,12 +144,12 @@
  "Figma": [],
  "IntelliJ IDEA": [],
  "VS Code": [],
- "React": [
+ "Vite": [
   "Mentalhealthmonitoringappfront",
   "ferrari-strategy",
   "max-hackaton"
  ],
- "Vite": [
+ "React": [
   "Mentalhealthmonitoringappfront",
   "ferrari-strategy",
   "max-hackaton"
