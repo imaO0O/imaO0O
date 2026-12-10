@@ -7,10 +7,10 @@
   "TSZH_Project",
   "mental-health"
  ],
- "Fastify": [
+ "Node.js": [
   "max-hackaton"
  ],
- "Node.js": [
+ "Fastify": [
   "max-hackaton"
  ],
  "Dart Frog": [
@@ -105,11 +105,11 @@
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
- "scikit-learn": [
+ "LightGBM": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
- "LightGBM": [
+ "scikit-learn": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
