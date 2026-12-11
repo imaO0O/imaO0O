@@ -101,15 +101,15 @@
   "mac-2026-hackaton",
   "vtb"
  ],
+ "scikit-learn": [
+  "mac-2026-hackaton",
+  "ozon-ml-champ"
+ ],
  "CatBoost": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
  "LightGBM": [
-  "mac-2026-hackaton",
-  "ozon-ml-champ"
- ],
- "scikit-learn": [
   "mac-2026-hackaton",
   "ozon-ml-champ"
  ],
