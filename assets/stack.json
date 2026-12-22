@@ -7,10 +7,10 @@
   "TSZH_Project",
   "mental-health"
  ],
- "Node.js": [
+ "Fastify": [
   "max-hackaton"
  ],
- "Fastify": [
+ "Node.js": [
   "max-hackaton"
  ],
  "Dart Frog": [
@@ -125,10 +125,10 @@
  "Polars": [
   "ozon-ml-champ"
  ],
- "Flutter": [
+ "BLoC": [
   "citrus-app"
  ],
- "BLoC": [
+ "Flutter": [
   "citrus-app"
  ],
  "Android": [],
